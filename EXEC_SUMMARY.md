@@ -10,11 +10,11 @@
 | **Scope** | Security, Availability, Confidentiality (AICPA 2017 TSC, Revised Points of Focus — 2022\) |
 | **Supporting detail** | 20 control narratives (CONTROLS.md), 18 gaps (GAP\_ASSESSMENT.md) |
 
-## Overall Readiness Posture: **Not Ready — estimated 7–9 months to audit-ready**
+## Overall Readiness Posture: **Not Ready — estimated 8–9 months to Type I readiness**
 
 Lattimore Ledger's engineering foundation is genuinely strong: encryption (SEC-08) and capacity management (AVL-01) passed cleanly, and the Okta/CI-CD backbone means many fixes are process work, not rebuilds. But of 20 controls assessed, only 2 are fully implemented. 18 carry gaps, 13 rated High. The pattern is consistent with a Series B company that built product first and governance never: the deficiencies concentrate in exactly the areas an auditor tests hardest — risk assessment, access review, incident readiness, and proof (not assumption) of recovery.
 
-**Proceeding directly to a Type II audit today would produce a qualified report or worse, at full audit cost.** The recommendation is: remediate (months 1–5), engage an auditor for a Type I to validate control design (month \~6), then open a Type II observation window of at least 3–6 months. A Type II report attests to controls operating over a period — the observation window cannot start until controls actually operate, which is what drives the 7–9 month estimate.
+**Proceeding directly to a Type II examination now risks significant exceptions and an unfavorable opinion.** Starting after the July 2026 readiness assessment, the proposed remediation window is August 2026 through February 2027 (months 1–7), consistent with the January penetration test and February disaster recovery test in GAP-13 and GAP-15. Target March–April 2027 (months 8–9) for Type I readiness, subject to verified closure of gaps and auditor agreement. Once controls operate and the scope is agreed with the auditor, plan a separate 3–6 month Type II observation period; report issuance would follow the examination. These are illustrative planning estimates, not guaranteed audit dates.
 
 ## Top 5 Risks (traced to GAP\_ASSESSMENT.md by ID)
 
@@ -30,4 +30,4 @@ Lattimore Ledger's engineering foundation is genuinely strong: encryption (SEC-0
 
 ## Recommended Decision
 
-Approve the remediation program in GAP\_ASSESSMENT.md (owners and dates assigned there), fund the two engineering-heavy items now (legacy system SSO migration — GAP-06; DR program — GAP-15) since they drive the critical path, and defer auditor engagement for Type I until the September–October 2026 remediation wave lands. Revisit adding Processing Integrity in the second audit cycle (see SYSTEM\_DESCRIPTION.md §6 — its exclusion this cycle is a judgment call leadership should ratify explicitly).  
+Approve the remediation program in GAP\_ASSESSMENT.md (owners and dates assigned there), fund the two engineering-heavy items now (legacy system SSO migration — GAP-06; DR program — GAP-15) since they drive the critical path, and begin auditor planning after the September–October 2026 remediation wave, but defer the Type I examination until the February 2027 critical-path tests and other material remediation are verified, targeting March–April 2027. Revisit adding Processing Integrity in the second audit cycle (see SYSTEM\_DESCRIPTION.md §6 — its exclusion this cycle is a judgment call leadership should ratify explicitly).  
