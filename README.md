@@ -1,6 +1,12 @@
-# SOC 2 Type II Readiness Assessment — Lattimore Ledger
+# SOC 2 Type II Readiness Assessment | Lattimore Ledger
 
-A fictional SaaS company GRC readiness assessment | Portfolio and skills demonstration
+![Framework: SOC 2](https://img.shields.io/badge/Framework-SOC%202-5266a5?style=flat-square) ![Scope: Security Availability Confidentiality](https://img.shields.io/badge/Scope-Security%20Availability%20Confidentiality-5266a5?style=flat-square) ![Environment: Fictional lab](https://img.shields.io/badge/Environment-Fictional%20lab-64748b?style=flat-square)
+
+**A fictional SaaS company | GRC and audit-readiness portfolio project**
+
+| 20 control narratives | 18 documented gaps | 5 executive risks |
+| :---: | :---: | :---: |
+| Trust Services Criteria mapping | Prioritized remediation | Executive reporting |
 
 **Lattimore Ledger is a fictional entity invented for this exercise. It shares the author's name only because the author (Derrick Lattimore) created the fictional scenario; this does not indicate any real commercial relationship. It is not a real operating company, has no customers or employees, and is not affiliated with any real business, past or present.**
 
@@ -29,10 +35,10 @@ No content in this repository describes a real company, system, or individual.
 
 | File | Description |
 | :---: | :---: |
-| SYSTEM\_DESCRIPTION.md | Company overview, system boundaries, infrastructure and architecture, service commitments |
-| CONTROLS.md | 20 control narratives across Security, Availability, and Confidentiality, each with TSC mapping and implementation status |
-| GAP\_ASSESSMENT.md | 18 gaps traced by ID to their source control, with severity rating, remediation owner, and target date |
-| EXEC\_SUMMARY.md | Overall readiness posture, top 5 risks traced to specific gap IDs, and recommended path to audit-readiness |
+| [`SYSTEM_DESCRIPTION.md`](./SYSTEM_DESCRIPTION.md) | Company overview, system boundaries, infrastructure and architecture, service commitments |
+| [`CONTROLS.md`](./CONTROLS.md) | 20 control narratives across Security, Availability, and Confidentiality, each with TSC mapping and implementation status |
+| [`GAP_ASSESSMENT.md`](./GAP_ASSESSMENT.md) | 18 gaps traced by ID to their source control, with severity rating, remediation owner, and target date |
+| [`EXEC_SUMMARY.md`](./EXEC_SUMMARY.md) | Overall readiness posture, top 5 risks traced to specific gap IDs, and recommended path to audit-readiness |
 
 The four documents are cross-referenced by ID: any control in CONTROLS.md marked less than fully implemented has exactly one matching row in GAP\_ASSESSMENT.md, every system or role named in a control narrative is established in SYSTEM\_DESCRIPTION.md, and every risk in EXEC\_SUMMARY.md traces back to a specific gap — mirroring how a real SOC 2 readiness package ties together across documents.
 
